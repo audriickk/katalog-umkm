@@ -42,8 +42,8 @@ export default async function Home() {
         <form action={tambah} className="card">
           <h3>Tambah produk</h3>
           <p className="muted">Data disimpan ke database Postgres.</p>
-          <label>Nama produk<input name="name" placeholder="Contoh: Kopi Tubruk" required /></label>
-          <label>Harga (Rp)<input name="price" type="number" min="0" placeholder="15000" required /></label>
+          <label>Nama produk<input name="name" placeholder="Contoh: Tuxedo" required /></label>
+          <label>Harga (Rp)<input name="price" type="number" min="0" placeholder="1500000" required /></label>
           <label>Deskripsi<textarea name="description" rows="3" placeholder="Keterangan singkat produk" /></label>
           <button type="submit">Simpan produk</button>
         </form>
