@@ -4,8 +4,8 @@ import { getDb } from '../lib/db';
 export const dynamic = 'force-dynamic';
 
 // === GANTI DENGAN DATA ANDA ===
-const NAMA_UMKM = 'Kedai Kopi Pamsky';
-const TAGLINE = 'Kopi dan camilan rumahan dari Pamulang.';
+const NAMA_UMKM = 'LuxSuite';
+const TAGLINE = 'solusi cerdas untuk acara anda';
 const NAMA = 'Ordrick Aditya Rcahmansyah';
 const NIM = '241011700441';
 // ==============================
